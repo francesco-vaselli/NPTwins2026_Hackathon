@@ -1,5 +1,7 @@
 # Flow Matching — Tutorial on Particle Jet from a CMS-like dataset 
 
+## Hey! This material has been edited with AI for improved clarity but the first draft was mine and the AI revision has also been 100% human reviewed. Enjoy :-)
+
 A three-notebook tutorial that builds up **Flow Matching** from scratch and applies it to simulating reconstruction-level jet features from gen-level features on a CMS-like experiment dataset.
 
 ## Notebooks
